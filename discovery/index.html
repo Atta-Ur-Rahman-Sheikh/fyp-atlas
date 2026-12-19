@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0yIDIzTDE4IDMybDE2LTl2NUwxOCAzNyAyIDI4WiIgZmlsbD0iIzQxMjI5YyIvPjxwYXRoIGQ9Ik0yIDE1TDE4IDI0bDE2LTl2NUwxOCAyOSAyIDIwWiIgZmlsbD0iIzc2NTNlZCIvPjxwYXRoIGQ9Ik0yIDEyTDE4IDNsMTYgOS0xNiA5WiIgZmlsbD0iIzllODRmZiIvPjxwYXRoIGQ9Ik0yIDEybDE2IDIgMTYtMi0xNiA5WiIgZmlsbD0iIzYzNDFkZiIvPjwvc3ZnPg==">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZmlsbD0iI2VlZjBjOSIgZD0iTTEgNWgxMnYyaDZWNWgxMnYyM0gxOXYyaC02di0ySDF6Ii8+PHBhdGggZmlsbD0iIzJkMzExZiIgZD0iTTMgN2g5djJoMnYxN2gtMnYtMkgzem0xNSAyaDJWN2g5djE3aC05djJoLTJ6Ii8+PHBhdGggZmlsbD0iI2Q3ZGNiNSIgZD0iTTUgMTBoNnYySDV6bTAgNWg3djJINXptMCA1aDV2Mkg1em0xNi0xMGg2djJoLTZ6bTAgNWg2djJoLTZ6bTAgNWg1djJoLTV6Ii8+PC9zdmc+">
 <title>Unlock · FYP Atlas</title>
 <style>
 @font-face{font-family:DM;src:url(../atlas.woff2) format('woff2');font-weight:100 1000;font-display:swap}
@@ -38,12 +38,30 @@ small{font-size:13px;display:flex;align-items:center;justify-content:center;gap:
 iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:white}
 #notice{position:fixed;bottom:21px;left:50%;transform:translateX(-50%);z-index:10;color:white;background:#24213a;font-size:14px;border-radius:12px;padding:12px 18px;max-width:95vw;width:max-content}
 @media(max-width:500px){#gate{padding:16px}form{padding:25px 23px}h1{font-size:25px}#art{height:135px}#brand{top:17px;left:20px;font-size:20px}}
+#gate{background:#d2d3ac;background-image:radial-gradient(#aeb184 1px,transparent 1px);background-size:6px 6px}
+body{color:#272b1a;background:#efefdc}
+main{background:#fbfaeb;border-radius:5px;box-shadow:7px 7px 0 #464a31;border:2px solid #242717;width:min(100%,466px)}
+#art{background:#d6d7b1;height:181px;border-bottom:2px solid #252919}
+#art img{position:absolute;inset:auto 0 0;width:100%;height:100%;image-rendering:pixelated}
+#brand{font-size:21px;background:#2d311f;color:#f3f4d6;padding:7px 12px;left:16px;top:15px;gap:9px;box-shadow:2px 2px #939570}
+#brand svg{width:30px;height:30px}
+p,small,.field,input::placeholder{color:#535841}
+.field,input,button,#unlock{border-radius:3px}
+.field{border:2px solid #363926;box-shadow:2px 2px #939878;background:#fffef4}
+.field:focus-within{border-color:#303922;box-shadow:0 0 0 3px #ccd2a9}
+input{color:#242718}
+#unlock{color:#fffde5;background:#363e24;box-shadow:3px 3px #818561;border:1px solid #20240f}
+#unlock:hover{background:#242917}
+#show:hover{color:#202612}
+button:focus-visible{outline-color:#626b42}
+#notice{background:#32371f;border-radius:3px}
+@media(max-width:500px){#art{height:148px}#brand{font-size:18px;left:13px;top:13px;padding:5px 9px}#brand svg{width:24px}}
 </style>
 </head>
 <body>
 <div id="gate">
 <main>
-<div id="art"><div id="brand"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M2 23L18 32l16-9v5L18 37 2 28Z" fill="#41229c"/><path d="M2 15L18 24l16-9v5L18 29 2 20Z" fill="#7653ed"/><path d="M2 12L18 3l16 9-16 9Z" fill="#9e84ff"/><path d="M2 12l16 2 16-2-16 9Z" fill="#6341df"/></svg>FYP Atlas</div></div>
+<div id="art"><div id="brand"><svg viewBox="0 0 32 32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#eef0c9" d="M1 5h12v2h6V5h12v23H19v2h-6v-2H1z"/><path fill="#2d311f" d="M3 7h9v2h2v17h-2v-2H3zm15 2h2V7h9v17h-9v2h-2z"/><path fill="#d7dcb5" d="M5 10h6v2H5zm0 5h7v2H5zm0 5h5v2H5zm16-10h6v2h-6zm0 5h6v2h-6zm0 5h5v2h-5z"/></svg>FYP Atlas</div></div>
 <form id="login">
 <h1>Unlock your workspace</h1>
 <p>Enter your password to access your research, shortlist and downloads.</p>
@@ -59,45 +77,456 @@ iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:white}
 </div>
 <div role="status" id="notice" hidden></div>
 <script type="module">
-// Local, deterministic SVG drawings. Each card has its own clip and pattern IDs.
-function skyline() {
-  const lines = [];
-  for (let j = 0; j < 68; j++) {
-    const t = j / 67,
-      y = 178 + 128 * t,
-      slope = (x) =>
-        (105 * Math.exp(-((x - 399 - 64 * t) ** 2) / 9500) +
-          80 * Math.exp(-((x - 658 + 38 * t) ** 2) / 11500) +
-          32 * Math.exp(-((x - 198 + 82 * t) ** 2) / 6200)) *
-          (1 - 0.7 * t) +
-        16 * Math.sin(x * 0.017 + t * 6) +
-        7 * Math.cos(x * 0.029 + t * 9);
-    let path = "";
-    for (let x = 0; x <= 800; x += 4)
-      path +=
-        (x ? "L" : "M") +
-        x +
-        " " +
-        (y - slope(x) - 0.04 * (x - 240)).toFixed(1);
-    lines.push(
-      '<path d="' +
-        path +
-        '" stroke-width="' +
-        (0.8 + t * 0.28) +
-        '" opacity="' +
-        (0.54 + 0.44 * t) +
-        '"/>',
-    );
+// Small integer grids keep every scene crisp at different card sizes.
+function skyline(kind = "sky", variant = 0) {
+  const sky = kind === "sky",
+    W = sky ? 320 : 160,
+    H = sky ? 100 : 60;
+  const c = document.createElement("canvas");
+  c.width = W;
+  c.height = H;
+  const ctx = c.getContext("2d"),
+    P = [
+      "#252918",
+      "#444934",
+      "#707653",
+      "#979c74",
+      "#b9bb92",
+      "#d6d7b1",
+      "#efefd2",
+      "#fffce1",
+    ];
+  const box = (x, y, w, h, k) => {
+    ctx.fillStyle = P[k];
+    ctx.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h));
+  };
+  const dot = (x, y, k) => box(x, y, 1, 1, k);
+  function line(x, y, X, Y, k, t = 1) {
+    const n = Math.max(1, Math.abs(X - x), Math.abs(Y - y));
+    for (let i = 0; i <= n; i++)
+      box(x + ((X - x) * i) / n, y + ((Y - y) * i) / n, t, t, k);
+  }
+  function oval(x, y, w, h, k) {
+    for (let v = -h; v <= h; v++) {
+      const q = Math.round(w * Math.sqrt(1 - (v / h) ** 2));
+      box(x - q, y + v, q * 2 + 1, 1, k);
+    }
+  }
+  function rect(x, y, w, h, k, edge = 0) {
+    box(x, y, w, h, edge);
+    box(x + 1, y + 1, w - 2, h - 2, k);
+  }
+  function mesh(x, y, w, h, k, step = 2) {
+    for (let j = 0; j < h; j++)
+      for (let i = j % 2; i < w; i += step) dot(x + i, y + j, k);
+  }
+  function star(x, y, k = 1) {
+    box(x - 2, y, 5, 1, k);
+    box(x, y - 2, 1, 5, k);
+    box(x - 1, y - 1, 3, 3, k);
+    dot(x, y, 6);
+  }
+  function cloud(x, y, k = 6) {
+    box(x, y, 39, 2, k);
+    box(x + 6, y - 3, 30, 4, k);
+    box(x + 11, y - 6, 15, 4, k);
+    box(x + 14, y - 8, 9, 3, k);
+    box(x + 29, y - 5, 4, 2, k);
+    box(x + 42, y + 1, 7, 1, k);
+    box(x - 6, y + 4, 14, 1, k);
+  }
+  function pine(x, y, h, k) {
+    box(x - 1, y - h, 2, h, k);
+    for (let j = 0; j < h * 0.86; j++) {
+      let w = Math.floor((j % Math.ceil(h / 4)) * 0.43 + j * 0.13);
+      if (j % 3 === 0) w++;
+      box(x - w, y - h + j, 2 * w + 1, 1, k);
+    }
+  }
+  if (sky) {
+    box(0, 0, W, H, 5);
+    for (let x = 0; x < W; x += 3)
+      for (let y = 0; y < 70; y += 3) if ((x * 3 + y) % 7 < 4) dot(x, y, 4);
+    oval(212, 35, 25, 25, 7);
+    cloud(103, 34);
+    cloud(167, 17);
+    cloud(270, 25);
+    cloud(79, 19);
+    for (let i = 0; i < 3; i++) {
+      const peaks = [
+        [
+          [0, 59],
+          [70, 39],
+          [115, 57],
+          [150, 29],
+          [189, 57],
+          [230, 41],
+          [273, 55],
+          [320, 27],
+        ],
+        [
+          [0, 75],
+          [84, 60],
+          [118, 38],
+          [158, 62],
+          [202, 47],
+          [230, 63],
+          [289, 46],
+          [320, 50],
+        ],
+        [
+          [0, 88],
+          [66, 73],
+          [100, 59],
+          [155, 77],
+          [208, 60],
+          [236, 74],
+          [280, 59],
+          [320, 65],
+        ],
+      ][i];
+      for (let u = 1; u < peaks.length; u++) {
+        const [x1, y1] = peaks[u - 1],
+          [x2, y2] = peaks[u];
+        for (let x = x1; x < x2; x++) {
+          const y = Math.round(
+            y1 +
+              ((y2 - y1) * (x - x1)) / (x2 - x1) +
+              Math.sin(x * 0.51) * 1.1 +
+              Math.sin(x * 0.18) * 2,
+          );
+          const k = 4 - i;
+          box(x, y, 1, 100 - y, k);
+          if (y1 > y2) {
+            box(
+              x,
+              y,
+              1,
+              Math.round(3 + Math.sin(x * 0.4) * 2 + (x2 - x) * 0.2),
+              k + 1,
+            );
+          }
+          for (let f = 1; f < 15; f += 2)
+            if ((x + f) % 3 === 0) dot(x, y + f, k - 1);
+        }
+      }
+    }
+    // Lake reflections and wooded slopes.
+    box(0, 76, 320, 24, 4);
+    for (let j = 0; j < 60; j++)
+      box((j * 83) % 320, 76 + ((j * 13) % 24), 3 + (j % 16), 1, j % 4 ? 3 : 6);
+    for (let x = 0; x < 320; x++) {
+      const h = Math.round(
+        70 +
+          34 * Math.exp(-((x - 168) ** 2) / 3000) +
+          Math.sin(x * 0.11) * 2 +
+          Math.cos(x * 0.42),
+      );
+      box(x, h, 1, 104 - h, 1);
+      if (x % 4 === 0 && (x < 122 || x > 197))
+        pine(x, h + 4, 7 + ((x * 7) % 12), 1);
+    }
+    // Observatory dome, ribbed cladding and telescope barrel.
+    const X = 247;
+    rect(221, 54, 52, 24, 4);
+    box(252, 57, 20, 20, 2);
+    mesh(256, 57, 15, 20, 1);
+    oval(X, 53, 24, 24, 0);
+    oval(X, 53, 22, 22, 5);
+    oval(X + 5, 53, 17, 21, 3);
+    oval(X + 7, 53, 13, 19, 2);
+    oval(X + 5, 53, 9, 19, 4);
+    oval(X + 8, 53, 7, 18, 1);
+    for (let x = 0; x < 4; x++)
+      line(228 + x * 5, 42 - x * 2, 226 + x * 5, 51, 3);
+    box(222, 53, 51, 21, 4);
+    box(251, 53, 22, 20, 2);
+    mesh(257, 56, 15, 18, 1);
+    rect(217, 52, 60, 5, 3);
+    box(219, 53, 50, 1, 6);
+    box(221, 57, 51, 2, 1);
+    for (let x = 226; x < 271; x += 7) {
+      rect(x, 62, 4, 9, 0);
+      box(x + 1, 63, 1, 5, 5);
+    }
+    rect(217, 73, 62, 5, 2);
+    box(218, 74, 47, 1, 5);
+    function barrel(x, y, n, r, k) {
+      for (let t = 0; t < n; t++)
+        line(
+          x + t - r * 0.6,
+          y - t * 0.65 - r,
+          x + t + r * 0.6,
+          y - t * 0.65 + r,
+          k,
+        );
+    }
+    barrel(252, 42, 34, 6, 0);
+    barrel(253, 41, 32, 4, 3);
+    barrel(252, 39, 31, 1, 6);
+    barrel(277, 26, 7, 8, 0);
+    barrel(278, 25, 4, 7, 4);
+    barrel(281, 23, 2, 7, 1);
+    barrel(257, 38, 3, 6, 0);
+    line(213, 74, 213, 39, 0);
+    line(210, 47, 216, 47, 0);
+    box(212, 39, 3, 3, 0);
+    for (let x = 0; x < 320; x++) {
+      let h = Math.round(
+        82 + 15 * Math.sin(x * 0.025 - 2) + Math.sin(x * 0.087) * 4,
+      );
+      if (x > 120 && x < 200) h += 15;
+      box(x, h, 1, 100 - h, 0);
+      if (x % 3 === 0 && h < 99) dot(x, h + 2, 2);
+    }
+    for (const [x, y, h] of [
+      [200, 96, 25],
+      [207, 91, 18],
+      [291, 91, 39],
+      [310, 90, 54],
+      [318, 90, 39],
+      [281, 87, 23],
+      [94, 101, 27],
+      [103, 102, 18],
+      [113, 104, 31],
+      [126, 105, 15],
+      [74, 108, 29],
+      [192, 102, 19],
+    ])
+      pine(x, y, h, 0);
+    for (const [x, y] of [
+      [152, 19],
+      [163, 24],
+      [188, 31],
+      [177, 27],
+    ]) {
+      line(x - 3, y, x, y + 2, 1);
+      line(x, y + 2, x + 3, y, 1);
+    }
+  } else {
+    box(0, 0, W, H, variant % 2 ? 5 : 4);
+    for (let x = 1; x < W; x += 4)
+      for (let y = 1; y < H; y += 4) dot(x, y, variant % 2 ? 4 : 3);
+    for (let j = 0; j < 5; j++) {
+      const x = 17 + ((j * 29 + variant * 11) % 123),
+        y = 9 + ((j * 13 + variant * 3) % 38);
+      if (x < 50 || x > 108) star(x, y, j % 2 ? 6 : 2);
+    }
+    for (let j = 0; j < 6; j++)
+      box(
+        (j % 2 ? 113 : 15) + j * 3,
+        17 + j * 5,
+        5 + (j % 3) * 4,
+        1,
+        variant % 2 ? 4 : 5,
+      );
+    oval(81, 51, 33, 3, 3);
+    oval(81, 50, 26, 2, 2);
+    switch (kind) {
+      case "monitor":
+        rect(58, 39, 43, 9, 3);
+        box(60, 40, 38, 3, 5);
+        box(87, 43, 10, 1, 0);
+        dot(62, 44, 0);
+        rect(56, 7, 43, 34, 2);
+        rect(55, 6, 40, 33, 5);
+        box(56, 7, 37, 1, 7);
+        box(56, 8, 1, 29, 6);
+        rect(59, 9, 32, 25, 3);
+        rect(60, 10, 30, 23, 0);
+        for (let j = 0; j < 6; j++) {
+          for (let i = 0; i < 25; i++) {
+            const y =
+              22 + 1.2 * j + Math.sin(i * 0.26 + j * 0.4) * (3 + j * 0.22);
+            dot(62 + i, y, 5);
+            if (i % 4 === 0 && j < 5)
+              line(
+                62 + i,
+                y,
+                62 + i,
+                23 +
+                  1.2 * j +
+                  Math.sin(i * 0.26 + (j + 1) * 0.4) * (3 + (j + 1) * 0.22),
+                4,
+              );
+          }
+        }
+        box(63, 13, 6, 1, 6);
+        box(70, 13, 2, 1, 4);
+        box(86, 36, 5, 1, 0);
+        for (let j = 0; j < 6; j++) box(96, 13 + j * 3, 2, 1, 0);
+        for (let j = 0; j < 7; j++) {
+          box(56 - j * 0.65, 45 + j, 40, 1, 0);
+          if (j > 0 && j < 6)
+            box(58 - j * 0.65, 45 + j, 36, 1, j === 5 ? 3 : 6);
+        }
+        for (let j = 0; j < 2; j++)
+          for (let i = 0; i < 11; i++) box(59 + i * 3 - j, 46 + j * 2, 2, 1, 1);
+        oval(101, 49, 5, 3, 0);
+        oval(101, 48, 4, 2, 5);
+        line(101, 46, 101, 48, 0);
+        line(104, 46, 108, 43, 0);
+        line(108, 43, 108, 36, 0);
+        line(108, 36, 99, 35, 0);
+        break;
+      case "care":
+        rect(67, 10, 20, 11, 2);
+        rect(70, 13, 14, 6, 5);
+        rect(54, 17, 52, 32, 1);
+        rect(53, 15, 48, 32, 5);
+        box(54, 16, 45, 2, 7);
+        box(54, 42, 46, 4, 3);
+        mesh(55, 40, 44, 2, 3);
+        for (let x of [56, 93]) {
+          rect(x, 16, 5, 30, 3);
+          rect(x - 1, 23, 7, 6, 6);
+          box(x + 1, 25, 3, 2, 1);
+        }
+        box(62, 26, 31, 2, 1);
+        oval(77, 31, 12, 12, 1);
+        oval(77, 31, 11, 11, 6);
+        box(74, 23, 7, 17, 0);
+        box(69, 28, 17, 7, 0);
+        for (let j = 0; j < 11; j++) {
+          box(94 + j, 49 - j, 9, 1, 0);
+          if (j > 0 && j < 10) box(95 + j, 49 - j, 7, 1, j < 6 ? 6 : 2);
+        }
+        break;
+      case "space":
+        for (let i = 0; i < 16; i++)
+          dot((i * 11) % 137, 7 + ((i * 21) % 50), 7);
+        oval(79, 30, 26, 25, 2);
+        oval(78, 29, 25, 24, 6);
+        oval(76, 27, 24, 22, 3);
+        for (let y = -18; y < 19; y++) {
+          const x = 76 + Math.sin(y * 0.32) * 6;
+          box(x - 7, 28 + y, 8 + ((y + 18) % 6), 1, 4);
+        }
+        function panel(x, y) {
+          for (let j = 0; j < 15; j++) {
+            box(x + j * 0.33, y + j, 22, 1, 0);
+            if (j > 0 && j < 14)
+              for (let i = 0; i < 5; i++)
+                box(x + 1 + i * 4 + j * 0.33, y + j, 3, 1, j % 5 === 0 ? 5 : 2);
+          }
+        }
+        line(47, 39, 109, 19, 0, 4);
+        panel(41, 33);
+        panel(94, 13);
+        rect(68, 21, 23, 20, 1);
+        rect(69, 19, 19, 20, 5);
+        box(70, 20, 17, 3, 7);
+        box(71, 32, 15, 5, 3);
+        mesh(72, 33, 12, 3, 2);
+        rect(74, 23, 9, 7, 0);
+        oval(87, 35, 10, 9, 0);
+        oval(88, 34, 9, 8, 5);
+        oval(90, 36, 6, 5, 3);
+        line(88, 34, 96, 42, 0, 2);
+        box(95, 41, 4, 4, 1);
+        break;
+      case "robot":
+        line(80, 8, 80, 15, 0, 2);
+        oval(81, 7, 3, 3, 0);
+        dot(80, 6, 7);
+        rect(54, 21, 54, 12, 2);
+        rect(59, 14, 44, 25, 2);
+        rect(58, 13, 43, 24, 6);
+        rect(62, 17, 35, 15, 0);
+        for (const x of [69, 87]) {
+          box(x, 21, 4, 7, 5);
+          box(x, 21, 2, 2, 7);
+        }
+        rect(65, 38, 30, 12, 3);
+        rect(69, 40, 22, 8, 5);
+        for (let x = 71; x < 89; x += 4) box(x, 42, 2, 4, 1);
+        for (let x of [55, 97]) rect(x, 39, 8, 10, 5);
+        break;
+      case "book":
+        rect(56, 9, 42, 41, 2);
+        rect(54, 7, 42, 41, 4);
+        box(60, 8, 34, 38, 6);
+        rect(64, 12, 26, 11, 3);
+        box(67, 15, 18, 1, 0);
+        box(67, 18, 14, 1, 0);
+        for (let i = 0; i < 5; i++) box(64, 27 + 3 * i, 22 - i, 1, 2);
+        for (let j = 0; j < 30; j++) {
+          box(85 + j * 0.55, 46 - j, 8, 1, 0);
+          box(86 + j * 0.55, 46 - j, 5, 1, 3);
+          box(86 + j * 0.55, 46 - j, 2, 1, 6);
+        }
+        line(85, 46, 84, 51, 0, 2);
+        line(91, 46, 84, 51, 0);
+        break;
+      case "camera":
+        rect(59, 18, 48, 30, 1);
+        rect(56, 16, 48, 30, 5);
+        rect(60, 12, 11, 5, 3);
+        rect(84, 11, 14, 6, 6);
+        box(57, 24, 46, 16, 1);
+        rect(60, 19, 7, 4, 7);
+        for (let r = 14; r > 0; r -= 2)
+          oval(81, 31, r, r, [0, 1, 2, 0, 5, 3, 0][r / 2 - 1]);
+        box(78, 27, 4, 3, 7);
+        dot(83, 32, 5);
+        break;
+      case "chip":
+        for (let i = 0; i < 4; i++) {
+          for (let j = 0; j < 9; j++) rect(62 + 4 * j, 7, 3, 46, 3);
+          ctx.translate(110, -50);
+          ctx.rotate(Math.PI / 2);
+        }
+        rect(61, 11, 39, 38, 1);
+        rect(63, 13, 35, 34, 3);
+        rect(67, 17, 27, 26, 0);
+        box(70, 20, 21, 20, 2);
+        mesh(70, 20, 21, 20, 3);
+        box(72, 22, 15, 1, 5);
+        dot(65, 15, 6);
+        break;
+      case "plant":
+        rect(69, 36, 24, 14, 2);
+        rect(66, 33, 30, 5, 5);
+        box(70, 38, 13, 10, 4);
+        box(71, 38, 3, 10, 6);
+        line(80, 33, 80, 17, 0, 2);
+        for (let j = 0; j < 2; j++) {
+          let k = j ? 1 : -1;
+          for (let y = 0; y < 17; y++) {
+            let w = Math.floor(6 * Math.sin((Math.PI * y) / 17));
+            box(80 + k * (18 - y) - w, 7 + y + j * 6, 2 * w + 2, 1, 0);
+            if (w > 1)
+              box(81 + k * (18 - y) - w, 7 + y + j * 6, 2 * w, 1, 3 + j);
+            dot(80 + k * (18 - y), 7 + y + j * 6, 0);
+          }
+        }
+        break;
+      default:
+        rect(60, 13, 40, 35, 1);
+        rect(58, 11, 40, 35, 5);
+        rect(62, 8, 18, 6, 3);
+        rect(62, 16, 32, 26, 2);
+        mesh(64, 18, 28, 22, 3);
+        oval(77, 29, 9, 9, 0);
+        oval(77, 29, 6, 6, 6);
+        oval(77, 29, 3, 3, 2);
+        rect(94, 29, 8, 18, 0);
+        rect(96, 28, 6, 14, 5);
+    }
   }
   return (
-    '<svg viewBox="0 0 800 260" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".78" fill="#9c89ce" opacity=".55"/></pattern><linearGradient id="skys"><stop stop-color="#f1edff"/><stop offset=".7" stop-color="#e6e0ff"/><stop offset="1" stop-color="#e6e0ff"/></linearGradient></defs><path fill="url(#dots)" d="M0 0h800v260H0z"/><circle cx="569" cy="97" r="65" fill="#ffab72"/><g stroke="#8272ca" stroke-width="1" fill="none" stroke-dasharray="3 5"><path d="M276 56v121M673 21v120M415 100V27H528"/><ellipse cx="573" cy="104" rx="167" ry="37" transform="rotate(-24 573 104)"/></g><g fill="#7760ca"><circle cx="276" cy="56" r="4"/><circle cx="673" cy="21" r="3"/></g><g fill="none" stroke="#7053c5">' +
-    lines.join("") +
-    '</g><g stroke="#5636ad" stroke-width="1.5"><path d="M342 50h14m-7-7v14m372-18h14m-7-7v14M182 101h14m-7-7v14"/><circle cx="415" cy="69" r="5" fill="#fff"/><circle cx="672" cy="75" r="5" fill="#fff"/></g></svg>'
+    '<img alt="" draggable="false" width="' +
+    W +
+    '" height="' +
+    H +
+    '" src="' +
+    c.toDataURL() +
+    '">'
   );
 }
 const $=id=>document.getElementById(id);
 $("art").insertAdjacentHTML("afterbegin",skyline());
-const config={"salt":"h719cA6jApsvY5M6nNobQQ==","rounds":1000000,"index":"vault/b60b84ec6b8c6cee7182ad9b9756f988e8bbff983ca14327ba686d1df2ea359a.bin"};
+const config={"salt":"LPdUUwRlF/QXhSz4Ht19xg==","rounds":1000000,"index":"vault/2443e331e0c4e459315148ca4105ea456c7740d88801df898d887de6feecdf9d.bin"};
 const direct=document.documentElement.dataset.section==="dashboard";
 const root=new URL(direct?"../":"./",location.href);
 const textEncoder=new TextEncoder();
